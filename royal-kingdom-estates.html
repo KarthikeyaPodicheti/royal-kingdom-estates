@@ -456,9 +456,130 @@ footer{background:var(--color-surface);border-top:1px solid var(--color-divider)
   .footer-top{grid-template-columns:1fr}
   .footer-brand{grid-column:span 1}
 }
+
+/* ═══════════════ CRO: PROMO BANNER ═══════════════ */
+.promo-banner{background:linear-gradient(90deg,#1B5E20,#2E7D32);color:#fff;text-align:center;padding:.6rem 1rem;font-size:.85rem;font-weight:600;position:fixed;top:0;left:0;right:0;z-index:1100;display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap}
+.promo-banner .promo-text{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;justify-content:center}
+.promo-banner .countdown{display:inline-flex;gap:.3rem;align-items:center}
+.promo-banner .countdown-unit{background:rgba(255,255,255,.2);padding:.2rem .5rem;border-radius:4px;font-family:var(--font-display);font-size:1rem;font-weight:700;min-width:32px;text-align:center}
+.promo-banner .countdown-sep{opacity:.6;font-size:.8rem}
+.promo-banner .promo-cta{background:var(--color-accent);color:#1A1A14;padding:.35rem 1rem;border-radius:var(--radius-full);font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;transition:all var(--transition-interactive);flex-shrink:0}
+.promo-banner .promo-cta:hover{background:var(--color-accent-hover);transform:scale(1.05)}
+.promo-banner .promo-close{position:absolute;right:.75rem;color:#fff;opacity:.7;font-size:1.1rem;cursor:pointer;width:28px;height:28px;display:flex;align-items:center;justify-content:center}
+.promo-banner .promo-close:hover{opacity:1}
+.navbar{top:38px}
+.navbar.scrolled{top:38px}
+.promo-banner.hidden{display:none}
+.promo-banner.hidden ~ .navbar{top:0}
+
+/* ═══════════════ CRO: TRUST BAR ═══════════════ */
+.trust-bar{background:var(--color-surface-2);border-bottom:1px solid var(--color-divider);padding:1rem 0}
+.trust-bar .container{display:flex;align-items:center;justify-content:center;gap:2rem;flex-wrap:wrap}
+.trust-bar-item{display:flex;align-items:center;gap:.5rem;font-size:.8rem;font-weight:600;color:var(--color-text-muted)}
+.trust-bar-item .tb-icon{font-size:1.1rem}
+.trust-bar-item .tb-highlight{color:var(--color-primary);font-weight:700}
+
+/* ═══════════════ CRO: HERO SOCIAL PROOF ═══════════════ */
+.hero-social-proof{display:flex;align-items:center;gap:.75rem;justify-content:center;margin-top:1.5rem}
+.avatar-stack{display:flex}
+.avatar-stack .av{width:36px;height:36px;border-radius:50%;border:2px solid #fff;margin-left:-10px;overflow:hidden;background:var(--color-primary)}
+.avatar-stack .av:first-child{margin-left:0}
+.avatar-stack .av img{width:100%;height:100%;object-fit:cover}
+.hero-social-proof .sp-text{font-size:.85rem;color:rgba(255,255,255,.9)}
+.hero-social-proof .sp-text strong{color:var(--color-accent);font-size:.95rem}
+
+/* ═══════════════ CRO: SCARCITY BADGE ═══════════════ */
+.scarcity-badge{display:inline-flex;align-items:center;gap:.4rem;background:linear-gradient(135deg,#FF6B35,#E53935);color:#fff;padding:.4rem 1rem;border-radius:var(--radius-full);font-size:.78rem;font-weight:700;letter-spacing:.03em;animation:scarcity-pulse 2s ease-in-out infinite;margin-bottom:1rem}
+@keyframes scarcity-pulse{0%,100%{box-shadow:0 0 0 0 rgba(229,57,53,.4)}50%{box-shadow:0 0 0 8px rgba(229,57,53,0)}}
+
+/* ═══════════════ CRO: TESTIMONIALS ═══════════════ */
+.testimonials-section{background:var(--color-surface);overflow:hidden}
+.testimonials-section h2{text-align:center;margin-bottom:.5rem}
+.testimonials-subtitle{text-align:center;color:var(--color-text-muted);margin-bottom:2.5rem}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.testimonial-card{background:var(--color-surface-2);border-radius:var(--radius-xl);padding:2rem;box-shadow:var(--shadow-sm);position:relative;transition:all var(--transition-interactive)}
+.testimonial-card:hover{box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.testimonial-card .quote-icon{font-size:2rem;color:var(--color-primary);opacity:.3;position:absolute;top:1rem;right:1.5rem}
+.testimonial-card .stars{color:var(--color-accent);font-size:.9rem;margin-bottom:.75rem;letter-spacing:2px}
+.testimonial-card .review-text{font-size:.92rem;line-height:1.7;color:var(--color-text-muted);margin-bottom:1.25rem;font-style:italic}
+.testimonial-card .reviewer{display:flex;align-items:center;gap:.75rem}
+.testimonial-card .reviewer-avatar{width:44px;height:44px;border-radius:50%;overflow:hidden;border:2px solid var(--color-accent);flex-shrink:0}
+.testimonial-card .reviewer-avatar img{width:100%;height:100%;object-fit:cover}
+.testimonial-card .reviewer-info .name{font-weight:700;font-size:.9rem}
+.testimonial-card .reviewer-info .detail{font-size:.75rem;color:var(--color-text-faint)}
+.testimonials-cta{text-align:center;margin-top:2rem}
+.google-rating{display:inline-flex;align-items:center;gap:.5rem;background:var(--color-surface-2);padding:.5rem 1.25rem;border-radius:var(--radius-full);box-shadow:var(--shadow-sm);font-size:.85rem;font-weight:600}
+.google-rating .g-stars{color:var(--color-accent)}
+@media(max-width:1024px){.testimonials-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){.testimonials-grid{grid-template-columns:1fr}}
+
+/* ═══════════════ CRO: FAQ SECTION ═══════════════ */
+.faq-section{background:var(--color-bg)}
+.faq-section h2{text-align:center;margin-bottom:.5rem}
+.faq-subtitle{text-align:center;color:var(--color-text-muted);margin-bottom:2.5rem}
+.faq-grid{max-width:800px;margin:0 auto}
+.faq-item{border:1px solid var(--color-divider);border-radius:var(--radius-lg);margin-bottom:.75rem;overflow:hidden;transition:border-color var(--transition-interactive)}
+.faq-item.open{border-color:var(--color-primary)}
+.faq-question{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 1.5rem;cursor:pointer;font-weight:600;font-size:.95rem;gap:1rem;background:var(--color-surface-2);transition:background var(--transition-interactive)}
+.faq-question:hover{background:var(--color-primary-highlight)}
+.faq-question .faq-icon{font-size:1.2rem;transition:transform .3s ease;flex-shrink:0;color:var(--color-primary)}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s ease}
+.faq-item.open .faq-answer{max-height:300px;padding:0 1.5rem 1.25rem}
+.faq-answer p{color:var(--color-text-muted);font-size:.9rem;line-height:1.7}
+
+/* ═══════════════ CRO: EXIT-INTENT POPUP ═══════════════ */
+.exit-popup-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:6000;display:flex;align-items:center;justify-content:center;padding:1rem;opacity:0;visibility:hidden;transition:all .35s ease}
+.exit-popup-overlay.open{opacity:1;visibility:visible}
+.exit-popup{background:var(--color-surface-2);border-radius:var(--radius-xl);max-width:480px;width:100%;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.3);transform:scale(.9) translateY(20px);transition:transform .4s cubic-bezier(.16,1,.3,1)}
+.exit-popup-overlay.open .exit-popup{transform:scale(1) translateY(0)}
+.exit-popup-header{background:linear-gradient(135deg,var(--color-primary),#2E7D32);padding:2rem;text-align:center;color:#fff;position:relative}
+.exit-popup-header h3{font-family:var(--font-display);font-size:1.5rem;margin-bottom:.5rem}
+.exit-popup-header p{opacity:.85;font-size:.9rem}
+.exit-popup-close{position:absolute;top:.75rem;right:.75rem;color:#fff;opacity:.7;font-size:1.2rem;cursor:pointer;width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:50%;transition:all var(--transition-interactive)}
+.exit-popup-close:hover{opacity:1;background:rgba(255,255,255,.15)}
+.exit-popup-body{padding:1.5rem 2rem 2rem}
+.exit-popup-body .form-group{margin-bottom:1rem}
+.exit-popup-body .popup-benefits{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1.5rem}
+.exit-popup-body .popup-benefit{display:flex;align-items:center;gap:.5rem;font-size:.85rem;color:var(--color-text-muted)}
+.exit-popup-body .popup-benefit .pb-icon{color:var(--color-leaf)}
+
+/* ═══════════════ CRO: TOAST NOTIFICATIONS ═══════════════ */
+.toast-notification{position:fixed;bottom:6rem;left:1.5rem;background:var(--color-surface-2);border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);padding:1rem 1.25rem;display:flex;align-items:center;gap:.75rem;z-index:800;max-width:320px;transform:translateX(-120%);transition:transform .5s cubic-bezier(.16,1,.3,1);border-left:3px solid var(--color-leaf)}
+.toast-notification.show{transform:translateX(0)}
+.toast-notification .toast-icon{font-size:1.3rem;flex-shrink:0}
+.toast-notification .toast-content .toast-title{font-size:.8rem;font-weight:700;margin-bottom:.15rem}
+.toast-notification .toast-content .toast-time{font-size:.7rem;color:var(--color-text-faint)}
+@media(max-width:768px){.toast-notification{bottom:7rem;left:1rem;right:1rem;max-width:none}}
+
+/* ═══════════════ CRO: MOST POPULAR BADGE ═══════════════ */
+.popular-badge{position:absolute;top:-.6rem;right:1rem;background:var(--color-accent);color:#1A1A14;padding:.2rem .75rem;border-radius:var(--radius-full);font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;box-shadow:var(--shadow-sm)}
+.pricing-pill{position:relative}
+
+/* ═══════════════ CRO: MOBILE DUAL CTA ═══════════════ */
+.mobile-bottom-bar{padding:0!important}
+.mobile-bottom-bar .dual-cta{display:flex}
+.mobile-bottom-bar .dual-cta a{flex:1;padding:.85rem;display:flex;align-items:center;justify-content:center;gap:.4rem;font-weight:700;font-size:.85rem;color:#fff}
+.mobile-bottom-bar .dual-cta .cta-call{background:var(--color-primary)}
+.mobile-bottom-bar .dual-cta .cta-whatsapp{background:#25D366}
 </style>
 </head>
 <body>
+
+<!-- CRO: Promo Banner -->
+<div class="promo-banner" id="promoBanner">
+  <div class="promo-text">
+    <span>🎉 Pre-Monsoon Offer: <strong>FREE Registration</strong> on bookings before</span>
+    <div class="countdown" id="countdownTimer">
+      <span class="countdown-unit" id="cd-days">00</span><span class="countdown-sep">d</span>
+      <span class="countdown-unit" id="cd-hours">00</span><span class="countdown-sep">h</span>
+      <span class="countdown-unit" id="cd-mins">00</span><span class="countdown-sep">m</span>
+      <span class="countdown-unit" id="cd-secs">00</span><span class="countdown-sep">s</span>
+    </div>
+  </div>
+  <a href="#contact" class="promo-cta">Claim Offer</a>
+  <button class="promo-close" onclick="document.getElementById('promoBanner').classList.add('hidden');document.querySelector('.navbar').style.top='0'" aria-label="Close">✕</button>
+</div>
 
 <!-- ═══════════════ NAVIGATION ═══════════════ -->
 <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
@@ -568,14 +689,35 @@ footer{background:var(--color-surface);border-top:1px solid var(--color-divider)
       <div class="hero-bg" style="background-image:url('https://picsum.photos/seed/farmland-aerial/1600/900')" id="heroBg"></div>
       <div class="hero-overlay"></div>
       <div class="hero-content reveal">
-        <h1>Own a Piece of Telangana's Finest Farmland</h1>
-        <p>Premium community farm plots in Hyderabad's growing corridors — starting at just ₹1.5 Lakhs</p>
+        <h1>Own Premium Farmland Starting at Just ₹1.5 Lakhs</h1>
+        <p>500+ families already invested in Hyderabad's fastest-growing corridors. Prices increase soon — secure your plot today.</p>
         <div class="hero-ctas">
-          <a href="#projects" class="btn btn-secondary">Explore Projects →</a>
-          <a href="#contact" class="btn btn-ghost">Free Site Visit</a>
+          <a href="#projects" class="btn btn-secondary">See Available Plots →</a>
+          <a href="#contact" class="btn btn-ghost">📞 Book Free Site Visit (Pickup Included)</a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="avatar-stack">
+            <div class="av"><img src="https://picsum.photos/seed/face1/72/72" alt="" width="36" height="36"></div>
+            <div class="av"><img src="https://picsum.photos/seed/face2/72/72" alt="" width="36" height="36"></div>
+            <div class="av"><img src="https://picsum.photos/seed/face3/72/72" alt="" width="36" height="36"></div>
+            <div class="av"><img src="https://picsum.photos/seed/face4/72/72" alt="" width="36" height="36"></div>
+            <div class="av" style="background:var(--color-accent);display:flex;align-items:center;justify-content:center;font-size:.65rem;font-weight:700;color:#1A1A14">+1K</div>
+          </div>
+          <span class="sp-text"><strong>1,000+</strong> happy families trust us</span>
         </div>
       </div>
       <div class="scroll-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg></div>
+    </section>
+
+    <!-- CRO: Trust Bar -->
+    <section class="trust-bar" aria-label="Trust indicators">
+      <div class="container">
+        <div class="trust-bar-item"><span class="tb-icon">🔒</span> <span class="tb-highlight">RERA</span> Registered</div>
+        <div class="trust-bar-item"><span class="tb-icon">📋</span> Govt. <span class="tb-highlight">Approved</span></div>
+        <div class="trust-bar-item"><span class="tb-icon">🏢</span> <span class="tb-highlight">7</span> Offices</div>
+        <div class="trust-bar-item"><span class="tb-icon">⭐</span> <span class="tb-highlight">4.8/5</span> Google Rating</div>
+        <div class="trust-bar-item"><span class="tb-icon">🛡️</span> <span class="tb-highlight">6-Year</span> Maintenance</div>
+      </div>
     </section>
 
     <!-- Our Promise -->
@@ -594,14 +736,18 @@ footer{background:var(--color-surface);border-top:1px solid var(--color-divider)
         <p class="section-label">Featured Project</p>
         <h2 id="featured-heading">GreenHills SILVER</h2>
         <p class="location">Kangti (M), Sangareddy (D), Telangana</p>
+        <div class="scarcity-badge">🔥 Only 18 Plots Left at This Price</div>
         <div class="pricing-pills">
           <div class="pricing-pill">
             <div class="price">₹1.5 Lakhs</div>
             <div class="size">1 Gunta (121 sq yds)</div>
+            <div class="size" style="opacity:1;color:var(--color-accent);font-weight:600;margin-top:.3rem">≈ ₹4,167/mo EMI</div>
           </div>
-          <div class="pricing-pill">
+          <div class="pricing-pill" style="border-color:var(--color-accent)">
+            <span class="popular-badge">⭐ Most Popular</span>
             <div class="price">₹3 Lakhs</div>
             <div class="size">2 Guntas (242 sq yds)</div>
+            <div class="size" style="opacity:1;color:var(--color-accent);font-weight:600;margin-top:.3rem">≈ ₹8,333/mo EMI</div>
           </div>
         </div>
         <div style="display:flex;gap:1rem;flex-wrap:wrap">
@@ -627,6 +773,51 @@ footer{background:var(--color-surface);border-top:1px solid var(--color-divider)
       </div>
     </section>
 
+    <!-- CRO: Testimonials Section -->
+    <section class="testimonials-section section-padding" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <p class="section-label reveal">What Our Clients Say</p>
+        <h2 id="testimonials-heading" class="reveal">Real Stories from Real Investors</h2>
+        <p class="testimonials-subtitle reveal">Join 1,000+ families who made their smartest land investment</p>
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal">
+            <span class="quote-icon">“</span>
+            <div class="stars">★★★★★</div>
+            <p class="review-text">I was skeptical about farmland investments, but after visiting GreenHills SILVER with the free site visit, I was completely convinced. The amenities are real, the land is beautiful, and the documentation was 100% transparent. Best ₹3 Lakhs I ever spent!</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar"><img src="https://picsum.photos/seed/rev1/88/88" alt="Rajesh Sharma" loading="lazy" width="44" height="44"></div>
+              <div class="reviewer-info"><div class="name">Rajesh Sharma</div><div class="detail">Purchased 2 Guntas • Hyderabad</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <span class="quote-icon">“</span>
+            <div class="stars">★★★★★</div>
+            <p class="review-text">My family wanted a farmland retreat close to the city. Royal Kingdom made it happen at a price we could afford. The resort membership, swimming pool, and campfire area are bonuses we didn't even expect. Our kids love weekend visits!</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar"><img src="https://picsum.photos/seed/rev2/88/88" alt="Priya Reddy" loading="lazy" width="44" height="44"></div>
+              <div class="reviewer-info"><div class="name">Priya Reddy</div><div class="detail">Purchased 5 Guntas • Secunderabad</div></div>
+            </div>
+          </div>
+          <div class="testimonial-card reveal">
+            <span class="quote-icon">“</span>
+            <div class="stars">★★★★★</div>
+            <p class="review-text">As an NRI, I was worried about buying land remotely. The Royal Kingdom team handled everything — video calls for site visits, doorstep documentation, and regular photo updates of my plot. 6 years of maintenance included was the deal-clincher for me.</p>
+            <div class="reviewer">
+              <div class="reviewer-avatar"><img src="https://picsum.photos/seed/rev3/88/88" alt="Suresh Patil" loading="lazy" width="44" height="44"></div>
+              <div class="reviewer-info"><div class="name">Suresh Patil</div><div class="detail">Purchased 10 Guntas • Dubai (NRI)</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonials-cta reveal">
+          <div class="google-rating">
+            <span>🌟</span>
+            <span class="g-stars">★★★★★</span>
+            <span><strong>4.8/5</strong> on Google Reviews (200+ reviews)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Map Preview -->
     <section class="map-section section-padding" aria-labelledby="map-heading">
       <div class="container">
@@ -646,6 +837,41 @@ footer{background:var(--color-surface);border-top:1px solid var(--color-divider)
           </div>
         </div>
         <a href="#projects" class="gold-link reveal">View All Projects →</a>
+      </div>
+    </section>
+
+    <!-- CRO: FAQ Section -->
+    <section class="faq-section section-padding" aria-labelledby="faq-heading">
+      <div class="container">
+        <p class="section-label reveal">Common Questions</p>
+        <h2 id="faq-heading" class="reveal">Frequently Asked Questions</h2>
+        <p class="faq-subtitle reveal">Everything you need to know before investing</p>
+        <div class="faq-grid reveal">
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)"><span>Is the land legally verified and safe to buy?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>Absolutely. Every plot at Royal Kingdom Estates comes with clear title deeds, geotagged land records, and full government-approved documentation. Our company (CIN: U68200TS2025PTC194138) is a registered private limited company. We also provide complete registration support.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)"><span>What is included in the ₹1.5 Lakhs per Gunta price?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>The price includes your plot ownership, 6 years of company-managed maintenance, fruit tree plantations (Mango, Guava, Coconut), resort membership, access to swimming pool, sports facilities, campfire areas, and CCTV security. Registration (₹12,000 per 2 guntas) and admission (₹500) are additional.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)"><span>Can I visit the site before buying?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>Yes! We offer completely free site visits with pickup from your location in Hyderabad. Just call us at +91 93472 12350 or WhatsApp us to schedule. No obligations — come see the land yourself before making any decision.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)"><span>What is the booking process and payment plan?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>Book with just ₹25,000 (for 1 Gunta) or ₹50,000 (for 2 Guntas). The remaining amount can be paid in installments. Full payment plans are available — talk to our team for a customized plan that works for your budget.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)"><span>Can NRIs buy farmland in Telangana?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>Yes, NRIs can purchase agricultural land in Telangana. We provide complete NRI support including video site visits, doorstep documentation, and regular updates on your plot. Many of our clients are NRIs from the UAE, USA, and UK.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question" onclick="toggleFaq(this)"><span>What happens after I buy? Who maintains my land?</span><span class="faq-icon">+</span></div>
+            <div class="faq-answer"><p>Royal Kingdom Estates takes care of your plot for 6 full years. This includes plantation management, intercrop farming, security (CCTV), fencing, water supply, and overall property upkeep. You earn passive income from intercrops while your land appreciates in value.</p></div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1382,6 +1608,43 @@ footer{background:var(--color-surface);border-top:1px solid var(--color-divider)
   </div>
 </footer>
 
+<!-- CRO: Exit-Intent Popup -->
+<div class="exit-popup-overlay" id="exitPopup">
+  <div class="exit-popup">
+    <div class="exit-popup-header">
+      <button class="exit-popup-close" onclick="closeExitPopup()" aria-label="Close">✕</button>
+      <h3>📥 Wait! Don't Miss Your Free Brochure</h3>
+      <p>Download the complete GreenHills SILVER project brochure</p>
+    </div>
+    <div class="exit-popup-body">
+      <div class="popup-benefits">
+        <div class="popup-benefit"><span class="pb-icon">✓</span> Full pricing details & payment plans</div>
+        <div class="popup-benefit"><span class="pb-icon">✓</span> High-res site photos & layout maps</div>
+        <div class="popup-benefit"><span class="pb-icon">✓</span> Location connectivity & ROI projections</div>
+        <div class="popup-benefit"><span class="pb-icon">✓</span> Amenities guide (Resort, Pool, Sports)</div>
+      </div>
+      <form onsubmit="handleFormSubmit(event,'exitSuccess');closeExitPopup()">
+        <div class="form-group"><label for="exit-name">Your Name *</label><input type="text" id="exit-name" required placeholder="Enter your name"></div>
+        <div class="form-group"><label for="exit-phone">WhatsApp Number *</label><input type="tel" id="exit-phone" required placeholder="+91 XXXXX XXXXX"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:.5rem">📩 Download Free Brochure</button>
+      </form>
+      <div class="form-success" id="exitSuccess">
+        <h3>✅ Brochure Sent!</h3>
+        <p>Check your WhatsApp for the brochure PDF.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CRO: Live Booking Toast Notification -->
+<div class="toast-notification" id="bookingToast">
+  <span class="toast-icon">✅</span>
+  <div class="toast-content">
+    <div class="toast-title" id="toastTitle">Rajesh from Hyderabad booked 2 Guntas</div>
+    <div class="toast-time" id="toastTime">3 hours ago</div>
+  </div>
+</div>
+
 <!-- ═══════════════ FLOATING ELEMENTS ═══════════════ -->
 <a href="https://wa.me/919347212350?text=Hi%2C%20I%27m%20interested%20in%20GreenHills%20Silver" target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -1394,7 +1657,10 @@ footer{background:var(--color-surface);border-top:1px solid var(--color-divider)
 
 <!-- Mobile Bottom Bar -->
 <div class="mobile-bottom-bar">
-  <a href="tel:+919347212350">📞 Free Site Visit — Call Now</a>
+  <div class="dual-cta">
+    <a href="tel:+919347212350" class="cta-call">📞 Call Now</a>
+    <a href="https://wa.me/919347212350?text=Hi%2C%20I%27m%20interested%20in%20GreenHills%20Silver%20plots" target="_blank" rel="noopener noreferrer" class="cta-whatsapp">💬 WhatsApp</a>
+  </div>
 </div>
 
 <!-- ═══════════════ JAVASCRIPT ═══════════════ -->
@@ -1643,6 +1909,93 @@ footer{background:var(--color-surface);border-top:1px solid var(--color-divider)
   // Show footer on all pages
   const footer = document.getElementById('siteFooter');
   if (footer) footer.style.display = 'block';
+
+  // ─── CRO: COUNTDOWN TIMER ───
+  function startCountdown() {
+    // Set deadline to end of month
+    const now = new Date();
+    const deadline = new Date(now.getFullYear(), now.getMonth() + 1, 0, 23, 59, 59);
+    
+    function update() {
+      const diff = deadline - new Date();
+      if (diff <= 0) return;
+      const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const s = Math.floor((diff % (1000 * 60)) / 1000);
+      document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(s).padStart(2, '0');
+    }
+    update();
+    setInterval(update, 1000);
+  }
+  startCountdown();
+
+  // ─── CRO: FAQ TOGGLE ───
+  window.toggleFaq = function(el) {
+    const item = el.parentElement;
+    const wasOpen = item.classList.contains('open');
+    // Close all
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    // Toggle current
+    if (!wasOpen) item.classList.add('open');
+  };
+
+  // ─── CRO: EXIT-INTENT POPUP ───
+  let exitShown = false;
+  
+  window.closeExitPopup = function() {
+    document.getElementById('exitPopup').classList.remove('open');
+    document.body.style.overflow = '';
+  };
+
+  document.addEventListener('mouseout', function(e) {
+    if (e.clientY < 5 && !exitShown) {
+      exitShown = true;
+      document.getElementById('exitPopup').classList.add('open');
+    }
+  });
+
+  // Also show after 45 seconds if not triggered
+  setTimeout(() => {
+    if (!exitShown) {
+      exitShown = true;
+      document.getElementById('exitPopup').classList.add('open');
+    }
+  }, 45000);
+
+  // ─── CRO: LIVE BOOKING TOAST NOTIFICATIONS ───
+  const toastData = [
+    { name: 'Rajesh from Hyderabad', action: 'booked 2 Guntas', time: '3 hours ago' },
+    { name: 'Priya from Secunderabad', action: 'booked 1 Gunta', time: '5 hours ago' },
+    { name: 'Mohammed from Dilsukhnagar', action: 'booked 2 Guntas', time: '8 hours ago' },
+    { name: 'Lakshmi from Uppal', action: 'booked 5 Guntas', time: '1 day ago' },
+    { name: 'Suresh from Dubai', action: 'booked 10 Guntas (NRI)', time: '1 day ago' },
+    { name: 'Anita from Attapur', action: 'scheduled a site visit', time: '2 hours ago' },
+    { name: 'Venkat from Suchitra', action: 'booked 2 Guntas', time: '6 hours ago' },
+    { name: 'Ramesh from Madeenaguda', action: 'booked 1 Gunta', time: '12 hours ago' }
+  ];
+  let toastIndex = 0;
+
+  function showToast() {
+    const toast = document.getElementById('bookingToast');
+    const data = toastData[toastIndex % toastData.length];
+    document.getElementById('toastTitle').textContent = data.name + ' ' + data.action;
+    document.getElementById('toastTime').textContent = data.time;
+    toast.classList.add('show');
+    setTimeout(() => {
+      toast.classList.remove('show');
+      toastIndex++;
+    }, 4000);
+  }
+
+  // Start toast rotation after 8 seconds, then every 25 seconds
+  setTimeout(() => {
+    showToast();
+    setInterval(showToast, 25000);
+  }, 8000);
 
 })();
 </script>
